@@ -1,5 +1,7 @@
 
 import java.awt.Color;
+import java.util.Random;
+import static javax.management.Query.or;
 
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
@@ -62,8 +64,8 @@ public class Gombook extends javax.swing.JFrame {
         jScrollPane1 = new javax.swing.JScrollPane();
         txtKiiras = new javax.swing.JTextArea();
         pnlGepvalasztasa = new javax.swing.JPanel();
-        scpGep = new javax.swing.JScrollPane();
-        jTextArea2 = new javax.swing.JTextArea();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        txtGep = new javax.swing.JTextArea();
         btnIndul = new javax.swing.JButton();
         btnKilep = new javax.swing.JButton();
 
@@ -358,9 +360,10 @@ public class Gombook extends javax.swing.JFrame {
 
         pnlGepvalasztasa.setBorder(javax.swing.BorderFactory.createTitledBorder("Gép választása"));
 
-        jTextArea2.setColumns(20);
-        jTextArea2.setRows(5);
-        scpGep.setViewportView(jTextArea2);
+        txtGep.setEditable(false);
+        txtGep.setColumns(20);
+        txtGep.setRows(5);
+        jScrollPane2.setViewportView(txtGep);
 
         javax.swing.GroupLayout pnlGepvalasztasaLayout = new javax.swing.GroupLayout(pnlGepvalasztasa);
         pnlGepvalasztasa.setLayout(pnlGepvalasztasaLayout);
@@ -368,15 +371,14 @@ public class Gombook extends javax.swing.JFrame {
             pnlGepvalasztasaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(pnlGepvalasztasaLayout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(scpGep, javax.swing.GroupLayout.DEFAULT_SIZE, 107, Short.MAX_VALUE)
+                .addComponent(jScrollPane2, javax.swing.GroupLayout.DEFAULT_SIZE, 125, Short.MAX_VALUE)
                 .addContainerGap())
         );
         pnlGepvalasztasaLayout.setVerticalGroup(
             pnlGepvalasztasaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(pnlGepvalasztasaLayout.createSequentialGroup()
-                .addContainerGap()
-                .addComponent(scpGep, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addComponent(jScrollPane2, javax.swing.GroupLayout.DEFAULT_SIZE, 46, Short.MAX_VALUE)
+                .addContainerGap())
         );
 
         btnIndul.setText("Indul");
@@ -394,39 +396,46 @@ public class Gombook extends javax.swing.JFrame {
             pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(pnlJatekLayout.createSequentialGroup()
                 .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(btnKilep)
-                    .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                        .addGroup(pnlJatekLayout.createSequentialGroup()
-                            .addGap(115, 115, 115)
-                            .addComponent(lblKoPapirOllo, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGroup(pnlJatekLayout.createSequentialGroup()
-                            .addContainerGap()
-                            .addComponent(pnlValassz, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                            .addComponent(pnlGepvalasztasa, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                .addContainerGap(22, Short.MAX_VALUE))
+                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, pnlJatekLayout.createSequentialGroup()
+                        .addContainerGap()
+                        .addComponent(pnlValassz, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(pnlGepvalasztasa, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(pnlJatekLayout.createSequentialGroup()
+                        .addGap(115, 115, 115)
+                        .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addGroup(pnlJatekLayout.createSequentialGroup()
+                                .addComponent(btnKilep)
+                                .addGap(18, 18, 18))
+                            .addGroup(pnlJatekLayout.createSequentialGroup()
+                                .addComponent(lblKoPapirOllo, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(145, 145, 145)))))
+                .addContainerGap(26, Short.MAX_VALUE))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekLayout.createSequentialGroup()
                 .addGap(0, 0, Short.MAX_VALUE)
                 .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekLayout.createSequentialGroup()
-                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(70, 70, 70))
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekLayout.createSequentialGroup()
                         .addComponent(btnIndul)
-                        .addGap(152, 152, 152))))
+                        .addGap(152, 152, 152))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekLayout.createSequentialGroup()
+                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(77, 77, 77))))
         );
         pnlJatekLayout.setVerticalGroup(
             pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(pnlJatekLayout.createSequentialGroup()
                 .addGap(27, 27, 27)
                 .addComponent(lblKoPapirOllo)
-                .addGap(18, 18, 18)
-                .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(pnlValassz, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(pnlGepvalasztasa, javax.swing.GroupLayout.PREFERRED_SIZE, 56, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(31, 31, 31)
-                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlJatekLayout.createSequentialGroup()
+                        .addGap(12, 12, 12)
+                        .addComponent(pnlValassz, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(pnlJatekLayout.createSequentialGroup()
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(pnlGepvalasztasa, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
                 .addComponent(btnIndul)
                 .addGap(18, 18, 18)
                 .addComponent(btnKilep)
@@ -545,9 +554,30 @@ public class Gombook extends javax.swing.JFrame {
     }//GEN-LAST:event_rbnHEtedikGombActionPerformed
 
     private void btnIndulActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnIndulActionPerformed
-        String jatek;
+        Random random = new Random();
         
+        String[] jatek = {"kő", "papír", "olló"};
+        String gep = jatek[random.nextInt(3)];
         
+        txtGep.setText(gep);
+        
+        String eredmeny;
+        
+        if (jatek.equals(gep)) {
+            eredmeny = "Döntetlen!";
+        } else if (
+                (jatek.equals("ko") && gep.equals("ollo")) ||
+                (jatek.equals("papir") && gep.equals("ko")) ||
+                (jatek.equals("ollo") && gep.equals("papir"))
+        ) {
+            eredmeny = "Nyertél!";
+        } else {
+            eredmeny = "Vesztettél!";
+        }
+
+        txtKiiras.setText("Eredmény: " + eredmeny);
+        
+       
         
     }//GEN-LAST:event_btnIndulActionPerformed
 
@@ -605,8 +635,8 @@ public class Gombook extends javax.swing.JFrame {
     private javax.swing.JCheckBox chbNulladikGomb;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JTabbedPane jTabbedPane1;
-    private javax.swing.JTextArea jTextArea2;
     private javax.swing.JLabel lblKep;
     private javax.swing.JLabel lblKoPapirOllo;
     private javax.swing.JLabel lblValasztott;
@@ -622,7 +652,7 @@ public class Gombook extends javax.swing.JFrame {
     private javax.swing.JRadioButton rbtKo;
     private javax.swing.JRadioButton rbtOllo;
     private javax.swing.JRadioButton rbtPapir;
-    private javax.swing.JScrollPane scpGep;
+    private javax.swing.JTextArea txtGep;
     private javax.swing.JTextArea txtKiiras;
     private javax.swing.JTextField txtUres;
     // End of variables declaration//GEN-END:variables
