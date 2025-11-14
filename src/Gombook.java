@@ -1,3 +1,6 @@
+
+import java.awt.Color;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -25,180 +28,528 @@ public class Gombook extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        jLabel1 = new javax.swing.JLabel();
         buttonGroup1 = new javax.swing.ButtonGroup();
-        jPanel1 = new javax.swing.JPanel();
-        jPanel2 = new javax.swing.JPanel();
-        jButton1 = new javax.swing.JButton();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
-        jButton5 = new javax.swing.JButton();
-        jButton4 = new javax.swing.JButton();
-        jButton7 = new javax.swing.JButton();
-        jButton8 = new javax.swing.JButton();
-        jButton6 = new javax.swing.JButton();
-        jButton9 = new javax.swing.JButton();
-        jButton10 = new javax.swing.JButton();
+        buttonGroup2 = new javax.swing.ButtonGroup();
+        jTabbedPane1 = new javax.swing.JTabbedPane();
+        pnlGombokFul = new javax.swing.JPanel();
+        txtUres = new javax.swing.JTextField();
+        btnKilepes = new javax.swing.JButton();
+        pnlValasztas = new javax.swing.JPanel();
+        chbNulladikGomb = new javax.swing.JCheckBox();
+        rbnHarmadikGomb = new javax.swing.JRadioButton();
+        rbnOtodikGomb = new javax.swing.JRadioButton();
+        rbnHEtedikGomb = new javax.swing.JRadioButton();
+        lblValasztott = new javax.swing.JLabel();
+        lblKep = new javax.swing.JLabel();
+        pnlGombok = new javax.swing.JPanel();
+        btnEgy = new javax.swing.JButton();
+        btnKetto = new javax.swing.JButton();
+        btnHarom = new javax.swing.JButton();
+        btnOt = new javax.swing.JButton();
+        btnNegy = new javax.swing.JButton();
+        btnHet = new javax.swing.JButton();
+        btnNyolc = new javax.swing.JButton();
+        btnHat = new javax.swing.JButton();
+        btnKilenc = new javax.swing.JButton();
+        btnNulla = new javax.swing.JButton();
+        pnlJatek = new javax.swing.JPanel();
+        lblKoPapirOllo = new javax.swing.JLabel();
+        pnlValassz = new javax.swing.JPanel();
+        rbtKo = new javax.swing.JRadioButton();
+        rbtPapir = new javax.swing.JRadioButton();
+        rbtOllo = new javax.swing.JRadioButton();
+        jScrollPane1 = new javax.swing.JScrollPane();
+        txtKiiras = new javax.swing.JTextArea();
+        pnlGepvalasztasa = new javax.swing.JPanel();
+        scpGep = new javax.swing.JScrollPane();
+        jTextArea2 = new javax.swing.JTextArea();
+        btnIndul = new javax.swing.JButton();
+        btnKilep = new javax.swing.JButton();
 
-        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
-        jPanel1.setLayout(jPanel1Layout);
-        jPanel1Layout.setHorizontalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 100, Short.MAX_VALUE)
-        );
-        jPanel1Layout.setVerticalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 100, Short.MAX_VALUE)
-        );
+        jLabel1.setText("jLabel1");
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jPanel2.setBorder(javax.swing.BorderFactory.createTitledBorder(javax.swing.BorderFactory.createTitledBorder(javax.swing.BorderFactory.createTitledBorder(javax.swing.BorderFactory.createTitledBorder("Gombok")))));
-
-        jButton1.setText("1");
-        jButton1.addActionListener(new java.awt.event.ActionListener() {
+        txtUres.setEditable(false);
+        txtUres.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton1ActionPerformed(evt);
+                txtUresActionPerformed(evt);
             }
         });
 
-        jButton2.setText("2");
-        jButton2.addActionListener(new java.awt.event.ActionListener() {
+        btnKilepes.setText("Kilépés");
+        btnKilepes.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton2ActionPerformed(evt);
+                btnKilepesActionPerformed(evt);
             }
         });
 
-        jButton3.setText("3");
-        jButton3.addActionListener(new java.awt.event.ActionListener() {
+        pnlValasztas.setBorder(javax.swing.BorderFactory.createTitledBorder("Választás"));
+
+        buttonGroup1.add(chbNulladikGomb);
+        chbNulladikGomb.setText("0. gomb");
+        chbNulladikGomb.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton3ActionPerformed(evt);
+                chbNulladikGombActionPerformed(evt);
             }
         });
 
-        jButton5.setText("5");
-
-        jButton4.setText("4");
-
-        jButton7.setText("7");
-        jButton7.addActionListener(new java.awt.event.ActionListener() {
+        buttonGroup1.add(rbnHarmadikGomb);
+        rbnHarmadikGomb.setText("3. gomb");
+        rbnHarmadikGomb.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton7ActionPerformed(evt);
+                rbnHarmadikGombActionPerformed(evt);
             }
         });
 
-        jButton8.setText("8");
-        jButton8.addActionListener(new java.awt.event.ActionListener() {
+        buttonGroup1.add(rbnOtodikGomb);
+        rbnOtodikGomb.setText("5. gomb");
+        rbnOtodikGomb.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton8ActionPerformed(evt);
+                rbnOtodikGombActionPerformed(evt);
             }
         });
 
-        jButton6.setText("6");
-
-        jButton9.setText("9");
-
-        jButton10.setText("0");
-        jButton10.setMaximumSize(new java.awt.Dimension(75, 23));
-        jButton10.setMinimumSize(new java.awt.Dimension(75, 23));
-        jButton10.addActionListener(new java.awt.event.ActionListener() {
+        buttonGroup1.add(rbnHEtedikGomb);
+        rbnHEtedikGomb.setText("7. gomb");
+        rbnHEtedikGomb.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton10ActionPerformed(evt);
+                rbnHEtedikGombActionPerformed(evt);
             }
         });
 
-        javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
-        jPanel2.setLayout(jPanel2Layout);
-        jPanel2Layout.setHorizontalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(jButton10, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton7, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton4, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                            .addComponent(jButton5, javax.swing.GroupLayout.DEFAULT_SIZE, 76, Short.MAX_VALUE)
-                            .addComponent(jButton2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jButton6, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                            .addComponent(jButton3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
-                    .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addComponent(jButton8, javax.swing.GroupLayout.PREFERRED_SIZE, 76, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButton9, javax.swing.GroupLayout.PREFERRED_SIZE, 71, javax.swing.GroupLayout.PREFERRED_SIZE)))
+        javax.swing.GroupLayout pnlValasztasLayout = new javax.swing.GroupLayout(pnlValasztas);
+        pnlValasztas.setLayout(pnlValasztasLayout);
+        pnlValasztasLayout.setHorizontalGroup(
+            pnlValasztasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlValasztasLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(pnlValasztasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(rbnHarmadikGomb)
+                    .addComponent(rbnOtodikGomb)
+                    .addComponent(rbnHEtedikGomb)
+                    .addComponent(chbNulladikGomb))
                 .addContainerGap())
         );
-        jPanel2Layout.setVerticalGroup(
-            jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel2Layout.createSequentialGroup()
+        pnlValasztasLayout.setVerticalGroup(
+            pnlValasztasLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlValasztasLayout.createSequentialGroup()
                 .addContainerGap()
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton2, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton3, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addComponent(rbnHarmadikGomb)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(jButton5, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(jButton4, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addComponent(jButton6, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addComponent(rbnOtodikGomb)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jButton7, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton8, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton9, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(jButton10, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(33, Short.MAX_VALUE))
+                .addComponent(rbnHEtedikGomb)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(chbNulladikGomb)
+                .addContainerGap(14, Short.MAX_VALUE))
         );
+
+        lblValasztott.setText("Választott számok:");
+
+        lblKep.setIcon(new javax.swing.ImageIcon(getClass().getResource("/kepek/letöltés.png"))); // NOI18N
+
+        pnlGombok.setBorder(javax.swing.BorderFactory.createTitledBorder(javax.swing.BorderFactory.createTitledBorder(javax.swing.BorderFactory.createTitledBorder(javax.swing.BorderFactory.createTitledBorder("Gombok")))));
+
+        btnEgy.setText("1");
+        btnEgy.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnEgyActionPerformed(evt);
+            }
+        });
+
+        btnKetto.setText("2");
+        btnKetto.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnKettoActionPerformed(evt);
+            }
+        });
+
+        btnHarom.setText("3");
+        btnHarom.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnHaromActionPerformed(evt);
+            }
+        });
+
+        btnOt.setText("5");
+        btnOt.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnOtActionPerformed(evt);
+            }
+        });
+
+        btnNegy.setText("4");
+        btnNegy.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNegyActionPerformed(evt);
+            }
+        });
+
+        btnHet.setText("7");
+        btnHet.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnHetActionPerformed(evt);
+            }
+        });
+
+        btnNyolc.setText("8");
+        btnNyolc.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNyolcActionPerformed(evt);
+            }
+        });
+
+        btnHat.setText("6");
+        btnHat.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnHatActionPerformed(evt);
+            }
+        });
+
+        btnKilenc.setText("9");
+        btnKilenc.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnKilencActionPerformed(evt);
+            }
+        });
+
+        btnNulla.setText("0");
+        btnNulla.setMaximumSize(new java.awt.Dimension(75, 23));
+        btnNulla.setMinimumSize(new java.awt.Dimension(75, 23));
+        btnNulla.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNullaActionPerformed(evt);
+            }
+        });
+
+        javax.swing.GroupLayout pnlGombokLayout = new javax.swing.GroupLayout(pnlGombok);
+        pnlGombok.setLayout(pnlGombokLayout);
+        pnlGombokLayout.setHorizontalGroup(
+            pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlGombokLayout.createSequentialGroup()
+                .addGroup(pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(btnNulla, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnHet, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnEgy, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnNegy, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlGombokLayout.createSequentialGroup()
+                        .addGroup(pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(btnOt, javax.swing.GroupLayout.DEFAULT_SIZE, 76, Short.MAX_VALUE)
+                            .addComponent(btnKetto, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(btnHarom, javax.swing.GroupLayout.DEFAULT_SIZE, 72, Short.MAX_VALUE)
+                            .addComponent(btnHat, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                    .addGroup(pnlGombokLayout.createSequentialGroup()
+                        .addComponent(btnNyolc, javax.swing.GroupLayout.PREFERRED_SIZE, 76, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(btnKilenc, javax.swing.GroupLayout.PREFERRED_SIZE, 71, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        pnlGombokLayout.setVerticalGroup(
+            pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlGombokLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnEgy, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnKetto, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnHarom, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addGroup(pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                        .addComponent(btnOt, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addComponent(btnNegy, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(btnHat, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(pnlGombokLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnKilenc, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnNyolc, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnHet, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(btnNulla, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(0, 9, Short.MAX_VALUE))
+        );
+
+        javax.swing.GroupLayout pnlGombokFulLayout = new javax.swing.GroupLayout(pnlGombokFul);
+        pnlGombokFul.setLayout(pnlGombokFulLayout);
+        pnlGombokFulLayout.setHorizontalGroup(
+            pnlGombokFulLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlGombokFulLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(pnlGombokFulLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pnlGombokFulLayout.createSequentialGroup()
+                        .addComponent(lblValasztott)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(txtUres, javax.swing.GroupLayout.PREFERRED_SIZE, 147, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(pnlGombok, javax.swing.GroupLayout.PREFERRED_SIZE, 250, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(pnlGombokFulLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addComponent(pnlValasztas, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(btnKilepes, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(lblKep, javax.swing.GroupLayout.PREFERRED_SIZE, 89, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap())
+        );
+        pnlGombokFulLayout.setVerticalGroup(
+            pnlGombokFulLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlGombokFulLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(pnlGombokFulLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(pnlGombok, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGroup(pnlGombokFulLayout.createSequentialGroup()
+                        .addComponent(pnlValasztas, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(lblKep, javax.swing.GroupLayout.PREFERRED_SIZE, 90, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addGap(18, 18, 18)
+                .addGroup(pnlGombokFulLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnKilepes)
+                    .addComponent(lblValasztott)
+                    .addComponent(txtUres, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap())
+        );
+
+        jTabbedPane1.addTab("Gombok", pnlGombokFul);
+
+        lblKoPapirOllo.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
+        lblKoPapirOllo.setText("Kő papír olló");
+
+        pnlValassz.setBorder(javax.swing.BorderFactory.createTitledBorder("Válassz"));
+
+        buttonGroup2.add(rbtKo);
+        rbtKo.setText("Kő");
+
+        buttonGroup2.add(rbtPapir);
+        rbtPapir.setText("Olló");
+
+        buttonGroup2.add(rbtOllo);
+        rbtOllo.setText("Papír");
+
+        javax.swing.GroupLayout pnlValasszLayout = new javax.swing.GroupLayout(pnlValassz);
+        pnlValassz.setLayout(pnlValasszLayout);
+        pnlValasszLayout.setHorizontalGroup(
+            pnlValasszLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlValasszLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(rbtKo)
+                .addGap(18, 18, 18)
+                .addComponent(rbtOllo)
+                .addGap(18, 18, 18)
+                .addComponent(rbtPapir)
+                .addContainerGap(32, Short.MAX_VALUE))
+        );
+        pnlValasszLayout.setVerticalGroup(
+            pnlValasszLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlValasszLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(pnlValasszLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(rbtKo)
+                    .addComponent(rbtOllo)
+                    .addComponent(rbtPapir))
+                .addContainerGap())
+        );
+
+        txtKiiras.setEditable(false);
+        txtKiiras.setColumns(20);
+        txtKiiras.setRows(5);
+        jScrollPane1.setViewportView(txtKiiras);
+
+        pnlGepvalasztasa.setBorder(javax.swing.BorderFactory.createTitledBorder("Gép választása"));
+
+        jTextArea2.setColumns(20);
+        jTextArea2.setRows(5);
+        scpGep.setViewportView(jTextArea2);
+
+        javax.swing.GroupLayout pnlGepvalasztasaLayout = new javax.swing.GroupLayout(pnlGepvalasztasa);
+        pnlGepvalasztasa.setLayout(pnlGepvalasztasaLayout);
+        pnlGepvalasztasaLayout.setHorizontalGroup(
+            pnlGepvalasztasaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlGepvalasztasaLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(scpGep, javax.swing.GroupLayout.DEFAULT_SIZE, 107, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+        pnlGepvalasztasaLayout.setVerticalGroup(
+            pnlGepvalasztasaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlGepvalasztasaLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(scpGep, javax.swing.GroupLayout.PREFERRED_SIZE, 25, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+
+        btnIndul.setText("Indul");
+        btnIndul.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnIndulActionPerformed(evt);
+            }
+        });
+
+        btnKilep.setText("Kilép");
+
+        javax.swing.GroupLayout pnlJatekLayout = new javax.swing.GroupLayout(pnlJatek);
+        pnlJatek.setLayout(pnlJatekLayout);
+        pnlJatekLayout.setHorizontalGroup(
+            pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlJatekLayout.createSequentialGroup()
+                .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(btnKilep)
+                    .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                        .addGroup(pnlJatekLayout.createSequentialGroup()
+                            .addGap(115, 115, 115)
+                            .addComponent(lblKoPapirOllo, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGroup(pnlJatekLayout.createSequentialGroup()
+                            .addContainerGap()
+                            .addComponent(pnlValassz, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                            .addComponent(pnlGepvalasztasa, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                .addContainerGap(22, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekLayout.createSequentialGroup()
+                .addGap(0, 0, Short.MAX_VALUE)
+                .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekLayout.createSequentialGroup()
+                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(70, 70, 70))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pnlJatekLayout.createSequentialGroup()
+                        .addComponent(btnIndul)
+                        .addGap(152, 152, 152))))
+        );
+        pnlJatekLayout.setVerticalGroup(
+            pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pnlJatekLayout.createSequentialGroup()
+                .addGap(27, 27, 27)
+                .addComponent(lblKoPapirOllo)
+                .addGap(18, 18, 18)
+                .addGroup(pnlJatekLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(pnlValassz, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(pnlGepvalasztasa, javax.swing.GroupLayout.PREFERRED_SIZE, 56, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(31, 31, 31)
+                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(btnIndul)
+                .addGap(18, 18, 18)
+                .addComponent(btnKilep)
+                .addContainerGap(20, Short.MAX_VALUE))
+        );
+
+        jTabbedPane1.addTab("Játék", pnlJatek);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(39, 39, 39)
-                .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(203, Short.MAX_VALUE))
+                .addContainerGap()
+                .addComponent(jTabbedPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(104, 104, 104)
-                .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(204, Short.MAX_VALUE))
+                .addContainerGap()
+                .addComponent(jTabbedPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton2ActionPerformed
+    private void btnKettoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnKettoActionPerformed
+        txtUres.setText("2");
+        
+        
+        btnKetto.setBackground(Color.MAGENTA);
+        
+        
+    }//GEN-LAST:event_btnKettoActionPerformed
 
-    private void jButton8ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton8ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton8ActionPerformed
+    private void btnNyolcActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNyolcActionPerformed
+        txtUres.setText("8");
+        btnNyolc.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_btnNyolcActionPerformed
 
-    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton1ActionPerformed
+    private void btnEgyActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnEgyActionPerformed
+        txtUres.setText(txtUres.getText() + "1");
+        btnEgy.setBackground(Color.MAGENTA);
+        
+  
+        
+   
+        
+    }//GEN-LAST:event_btnEgyActionPerformed
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton3ActionPerformed
+    private void btnHaromActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHaromActionPerformed
+        txtUres.setText("3");
+        btnHarom.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_btnHaromActionPerformed
 
-    private void jButton10ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton10ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton10ActionPerformed
+    private void btnNullaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNullaActionPerformed
+        txtUres.setText("0");
+        btnNulla.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_btnNullaActionPerformed
 
-    private void jButton7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton7ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton7ActionPerformed
+    private void btnHetActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHetActionPerformed
+        txtUres.setText("7");
+        btnHet.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_btnHetActionPerformed
+
+    private void chbNulladikGombActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_chbNulladikGombActionPerformed
+        txtUres.setText("0");
+        btnNulla.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_chbNulladikGombActionPerformed
+            
+    private void btnKilepesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnKilepesActionPerformed
+        System.exit(0);
+        
+      
+    }//GEN-LAST:event_btnKilepesActionPerformed
+
+    private void txtUresActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtUresActionPerformed
+        
+    }//GEN-LAST:event_txtUresActionPerformed
+
+    private void btnNegyActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNegyActionPerformed
+        txtUres.setText("4");
+        btnNegy.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_btnNegyActionPerformed
+
+    private void btnOtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnOtActionPerformed
+        txtUres.setText("5");
+        btnOt.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_btnOtActionPerformed
+
+    private void btnHatActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHatActionPerformed
+        txtUres.setText("6");
+        btnHat.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_btnHatActionPerformed
+
+    private void btnKilencActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnKilencActionPerformed
+        txtUres.setText("9");
+        btnKilenc.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_btnKilencActionPerformed
+
+    private void rbnHarmadikGombActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_rbnHarmadikGombActionPerformed
+        txtUres.setText("3");
+        btnHarom.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_rbnHarmadikGombActionPerformed
+
+    private void rbnOtodikGombActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_rbnOtodikGombActionPerformed
+        txtUres.setText("5");
+        btnOt.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_rbnOtodikGombActionPerformed
+
+    private void rbnHEtedikGombActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_rbnHEtedikGombActionPerformed
+        txtUres.setText("7");
+        btnHet.setBackground(Color.MAGENTA);
+    }//GEN-LAST:event_rbnHEtedikGombActionPerformed
+
+    private void btnIndulActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnIndulActionPerformed
+        String jatek;
+        
+        
+        
+    }//GEN-LAST:event_btnIndulActionPerformed
 
     /**
      * @param args the command line arguments
@@ -236,18 +587,43 @@ public class Gombook extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnEgy;
+    private javax.swing.JButton btnHarom;
+    private javax.swing.JButton btnHat;
+    private javax.swing.JButton btnHet;
+    private javax.swing.JButton btnIndul;
+    private javax.swing.JButton btnKetto;
+    private javax.swing.JButton btnKilenc;
+    private javax.swing.JButton btnKilep;
+    private javax.swing.JButton btnKilepes;
+    private javax.swing.JButton btnNegy;
+    private javax.swing.JButton btnNulla;
+    private javax.swing.JButton btnNyolc;
+    private javax.swing.JButton btnOt;
     private javax.swing.ButtonGroup buttonGroup1;
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton10;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
-    private javax.swing.JButton jButton4;
-    private javax.swing.JButton jButton5;
-    private javax.swing.JButton jButton6;
-    private javax.swing.JButton jButton7;
-    private javax.swing.JButton jButton8;
-    private javax.swing.JButton jButton9;
-    private javax.swing.JPanel jPanel1;
-    private javax.swing.JPanel jPanel2;
+    private javax.swing.ButtonGroup buttonGroup2;
+    private javax.swing.JCheckBox chbNulladikGomb;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTabbedPane jTabbedPane1;
+    private javax.swing.JTextArea jTextArea2;
+    private javax.swing.JLabel lblKep;
+    private javax.swing.JLabel lblKoPapirOllo;
+    private javax.swing.JLabel lblValasztott;
+    private javax.swing.JPanel pnlGepvalasztasa;
+    private javax.swing.JPanel pnlGombok;
+    private javax.swing.JPanel pnlGombokFul;
+    private javax.swing.JPanel pnlJatek;
+    private javax.swing.JPanel pnlValassz;
+    private javax.swing.JPanel pnlValasztas;
+    private javax.swing.JRadioButton rbnHEtedikGomb;
+    private javax.swing.JRadioButton rbnHarmadikGomb;
+    private javax.swing.JRadioButton rbnOtodikGomb;
+    private javax.swing.JRadioButton rbtKo;
+    private javax.swing.JRadioButton rbtOllo;
+    private javax.swing.JRadioButton rbtPapir;
+    private javax.swing.JScrollPane scpGep;
+    private javax.swing.JTextArea txtKiiras;
+    private javax.swing.JTextField txtUres;
     // End of variables declaration//GEN-END:variables
 }
